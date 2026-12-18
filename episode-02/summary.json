@@ -1,0 +1,25 @@
+{
+  "total_skus": 120,
+  "open_order_lines": 125,
+  "oversold_skus": 9,
+  "total_shortfall_units": 14,
+  "total_oversell_cost": 410.0,
+  "by_type": {
+    "ghost_inventory": {
+      "skus": 3,
+      "cost": 160.0
+    },
+    "negative_available": {
+      "skus": 3,
+      "cost": 135.0
+    },
+    "stale_safety_buffer": {
+      "skus": 2,
+      "cost": 75.0
+    },
+    "barcode_mismatch": {
+      "skus": 1,
+      "cost": 40.0
+    }
+  }
+}

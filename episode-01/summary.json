@@ -1,0 +1,17 @@
+{
+  "order_rows": 49,
+  "unique_orders": 48,
+  "shipment_lines": 59,
+  "refund_rows": 3,
+  "gross_if_rows_summed": 1467.0,
+  "gross_dedup": 1443.0,
+  "refunds": 66.0,
+  "net": 1377.0,
+  "exceptions": 5,
+  "by_type": {
+    "duplicate_order_row": 1,
+    "paid_not_shipped": 1,
+    "refunded_but_shipped": 1,
+    "partial_refund": 2
+  }
+}

@@ -1,0 +1,4 @@
+order_id,refund_amount,refund_type,refunded_at
+#10427,12.0,partial,2026-12-03
+#10444,24.0,partial,2026-12-08
+#10433,30.0,full,2026-12-04

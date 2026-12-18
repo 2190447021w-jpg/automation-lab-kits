@@ -1,0 +1,10 @@
+sku,product_name,exception_type,store_listed,warehouse_on_hand,warehouse_reserved,warehouse_available,open_orders_qty,shortfall_qty,unit_price,oversell_cost,detail,action
+SKU-1012,Storage Basket - Slate,ghost_inventory,8,0,0,0,2,2,35.00,70.00,"store listed 8, warehouse on_hand 0, open orders 2","zero out SKU on store, cycle-count bin, notify customer"
+SKU-1027,Desk Lamp - Sage,ghost_inventory,5,0,0,0,2,2,25.00,50.00,"store listed 5, warehouse on_hand 0, open orders 2","zero out SKU on store, cycle-count bin, notify customer"
+SKU-1045,Tea Tin - Rust,ghost_inventory,6,0,0,0,1,1,40.00,40.00,"store listed 6, warehouse on_hand 0, open orders 1","zero out SKU on store, cycle-count bin, notify customer"
+SKU-1059,Brass Pen - Ink,negative_available,9,6,6,0,2,2,30.00,60.00,on_hand 6 minus reserved 6 = 0 avail vs 2 open,sync available (not on_hand) from 3PL to store
+SKU-1074,Linen Tote - Clay,negative_available,7,5,4,1,2,1,35.00,35.00,on_hand 5 minus reserved 4 = 1 avail vs 2 open,sync available (not on_hand) from 3PL to store
+SKU-1090,Notebook Set - Pine,negative_available,10,4,4,0,2,2,20.00,40.00,on_hand 4 minus reserved 4 = 0 avail vs 2 open,sync available (not on_hand) from 3PL to store
+SKU-1098,Linen Tote - Mist,stale_safety_buffer,4,2,0,2,4,2,25.00,50.00,"safety_buffer=0, avail 2 vs 4 open",restore safety buffer (>=5) and backorder shortfall
+SKU-1109,Ceramic Mug - Ash,stale_safety_buffer,3,1,0,1,2,1,25.00,25.00,"safety_buffer=0, avail 1 vs 2 open",restore safety buffer (>=5) and backorder shortfall
+SKU-1115,Canvas Apron - Ash,barcode_mismatch,5,0,0,0,1,1,40.00,40.00,store barcode 890120261115 != 3PL 890999991115,re-map barcode in 3PL sync and refund/backorder customer

@@ -1,0 +1,6 @@
+order_id,type,detail,action
+#10430,duplicate_order_row,appears 2 times in orders export,dedupe before counting revenue
+#10441,paid_not_shipped,"status=paid, 0 shipment lines",check warehouse / fulfillment queue
+#10433,refunded_but_shipped,"full refund 30.00, 1 shipment line(s)",confirm return received or write off
+#10427,partial_refund,"gross 42.00, refunded 12.00, net 30.00","book net, not gross"
+#10444,partial_refund,"gross 24.00, refunded 24.00, net 0.00","book net, not gross"
