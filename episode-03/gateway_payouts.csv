@@ -1,0 +1,8 @@
+payout_id,payout_date,order_count,gross_total,reported_fees,reserve_held,chargeback_deducted,dispute_fee,net_payout_sent,payout_status,notes
+PO-301,2026-03-02,14,848.00,28.82,0.00,0.00,0.00,819.18,paid,
+PO-302,2026-03-05,14,825.00,28.14,80.00,0.00,0.00,716.86,paid,Rolling reserve hold applied
+PO-303,2026-03-09,14,731.00,41.93,0.00,0.00,0.00,689.07,paid,Fee adjustment batch
+PO-304,2026-03-12,14,979.00,32.61,0.00,80.00,15.00,851.39,paid,Dispute ORD-3047
+PO-305,2026-03-16,14,897.00,30.22,60.00,0.00,0.00,806.78,paid,Rolling reserve hold applied
+PO-306,2026-03-19,13,931.00,43.41,0.00,0.00,0.00,887.59,paid,Fee adjustment batch
+PO-307,2026-03-23,2,80.94,2.94,0.00,0.00,0.00,78.00,paid,ACH transfer marked paid

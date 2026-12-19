@@ -1,0 +1,7 @@
+payout_id,payout_date,exception_type,expected_net,bank_deposited,gap_amount,detail,recommended_action
+PO-302,2026-03-05,rolling_reserve_held,796.86,716.86,80.00,Gateway withheld $80.00 rolling reserve,Verify reserve release date in processor dashboard and track as receivable
+PO-305,2026-03-16,rolling_reserve_held,866.78,806.78,60.00,Gateway withheld $60.00 rolling reserve,Verify reserve release date in processor dashboard and track as receivable
+PO-304,2026-03-12,unrecorded_chargeback,946.39,851.39,95.00,Chargeback $80.00 + dispute fee $15.00 (Dispute ORD-3047),Submit dispute evidence before deadline and book chargeback in ledger
+PO-303,2026-03-09,duplicate_gateway_fee,705.57,689.07,16.50,Reported fee $41.93 vs expected $25.43 (+$16.50),Export processor fee breakdown and request billing credit if double-charged
+PO-306,2026-03-19,duplicate_gateway_fee,900.09,887.59,12.50,Reported fee $43.41 vs expected $30.91 (+$12.50),Export processor fee breakdown and request billing credit if double-charged
+PO-307,2026-03-23,missing_bank_deposit,78.00,0.00,78.00,"Payout marked 'paid' for $78.00, bank received $0.00",Pull ACH trace ID from processor and verify settlement with bank

@@ -1,0 +1,30 @@
+{
+  "orders_audited": 85,
+  "payout_batches": 7,
+  "bank_deposits_matched": 6,
+  "total_gross_orders": 5291.94,
+  "total_expected_fees": 179.07,
+  "total_expected_net": 5112.87,
+  "total_bank_deposited": 4770.87,
+  "cash_gap_verified": 342.0,
+  "exceptions_flagged": 6,
+  "total_flagged_gap": 342.0,
+  "by_type": {
+    "rolling_reserve_held": {
+      "count": 2,
+      "gap_amount": 140.0
+    },
+    "unrecorded_chargeback": {
+      "count": 1,
+      "gap_amount": 95.0
+    },
+    "duplicate_gateway_fee": {
+      "count": 2,
+      "gap_amount": 29.0
+    },
+    "missing_bank_deposit": {
+      "count": 1,
+      "gap_amount": 78.0
+    }
+  }
+}
