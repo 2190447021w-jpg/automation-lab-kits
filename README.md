@@ -13,7 +13,7 @@ Free, deterministic, read-only Python audit scripts, synthetic demo CSVs, and we
 | :--- | :--- | :--- | :--- | :--- |
 | **Episode 1** | Store Orders vs. Warehouse Shipments vs. Refunds | **$90.00** (5 exceptions) | [Watch on YouTube](https://youtu.be/HHufySTSHus) | [`episode-01/`](./episode-01) |
 | **Episode 2** | 120 Store SKUs vs. 3PL Warehouse Stock | **$410.00** (9 oversold SKUs) | [Watch on YouTube](https://youtu.be/MGfj5yoQnMM) | [`episode-02/`](./episode-02) |
-| **Episode 3** | 85 Store Payouts vs. Gateway & Bank Deposits | **$342.00** (6 payout exceptions) | *Publishing soon* | [`episode-03/`](./episode-03) |
+| **Episode 3** | 85 Store Payouts vs. Gateway & Bank Deposits | **$342.00** (6 payout exceptions) | [Watch on YouTube](https://youtu.be/jqLULlDJC3w) · [Short](https://youtu.be/yKksBGzpj-w) | [`episode-03/`](./episode-03) |
 
 ---
 
@@ -38,7 +38,8 @@ Free, deterministic, read-only Python audit scripts, synthetic demo CSVs, and we
   ```
 
 ## Episode 3 — 85 Store Payouts vs. Gateway & Bank Deposits ($342 Missing or Held)
-- **Video:** *Publishing soon on [@AutomationLabTests](https://www.youtube.com/@AutomationLabTests)*
+- **Video:** https://youtu.be/jqLULlDJC3w
+- **Short:** https://youtu.be/yKksBGzpj-w
 - **Folder:** [`episode-03/`](./episode-03)
 - **What's inside:** 85 synthetic paid store orders, 7 gateway payout batches, 6 bank deposits, `reconcile_payouts.py`, 6-exception report (`exceptions.csv`), and weekly payout audit checklist.
 - **Run locally:**
