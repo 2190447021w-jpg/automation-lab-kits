@@ -1,0 +1,16 @@
+order_id,label_id,exception_type,shipping_charged,carrier_billed,gap_amount,detail,recommended_action
+ORD-5012,LBL-7013,label_billed_for_cancelled_order,0.00,18.40,18.40,"Order cancelled, label still billed $18.40",Check whether the label was used; request a void/refund from the carrier if unused
+ORD-5037,LBL-7037,label_billed_for_cancelled_order,0.00,17.60,17.60,"Order cancelled, label still billed $17.60",Check whether the label was used; request a void/refund from the carrier if unused
+ORD-5061,LBL-7062,label_billed_for_cancelled_order,0.00,16.30,16.30,"Order cancelled, label still billed $16.30",Check whether the label was used; request a void/refund from the carrier if unused
+ORD-5008,LBL-7009,duplicate_label,8.20,8.20,8.20,"Second label for the same order (first label LBL-7008), billed $8.20",Confirm whether the order was split into two parcels or the label was reprinted and unused
+ORD-5044,LBL-7045,duplicate_label,7.85,7.85,7.85,"Second label for the same order (first label LBL-7044), billed $7.85",Confirm whether the order was split into two parcels or the label was reprinted and unused
+ORD-5079,LBL-7080,duplicate_label,12.75,12.75,12.75,"Second label for the same order (first label LBL-7079), billed $12.75",Confirm whether the order was split into two parcels or the label was reprinted and unused
+ORD-5019,LBL-7020,carrier_surcharge,8.20,30.70,22.50,Address correction $22.50 added on top of label cost $8.20,"Review the surcharge reason; dispute if the carrier applied it in error, otherwise price it in"
+ORD-5052,LBL-7053,carrier_surcharge,8.20,14.70,6.50,Residential delivery $6.50 added on top of label cost $8.20,"Review the surcharge reason; dispute if the carrier applied it in error, otherwise price it in"
+ORD-5066,LBL-7067,carrier_surcharge,8.20,30.70,22.50,Address correction $22.50 added on top of label cost $8.20,"Review the surcharge reason; dispute if the carrier applied it in error, otherwise price it in"
+ORD-5091,LBL-7091,carrier_surcharge,8.20,23.40,15.20,Additional handling $15.20 added on top of label cost $8.20,"Review the surcharge reason; dispute if the carrier applied it in error, otherwise price it in"
+ORD-5003,LBL-7003,shipping_undercharged,4.99,9.40,4.41,"Customer paid $4.99 shipping, label cost $9.40",Review shipping rates or weight/zone settings for this product
+ORD-5031,LBL-7031,shipping_undercharged,5.49,9.80,4.31,"Customer paid $5.49 shipping, label cost $9.80",Review shipping rates or weight/zone settings for this product
+ORD-5058,LBL-7059,shipping_undercharged,5.99,11.30,5.31,"Customer paid $5.99 shipping, label cost $11.30",Review shipping rates or weight/zone settings for this product
+ORD-5084,LBL-7085,shipping_undercharged,6.49,12.75,6.26,"Customer paid $6.49 shipping, label cost $12.75",Review shipping rates or weight/zone settings for this product
+ORD-51O4,LBL-7097,label_order_not_in_export,,7.85,7.85,"Label billed $7.85, order reference ""ORD-51O4"" not found in store export",Look up the tracking number in the carrier portal and match it to the real order
